@@ -149,7 +149,9 @@ We can see a config file, open it
     cat wp-config.php
 we can see we have a username and password to MySQL, maybe its the same for the ssh?
 |username|password  |
+
 |--|--|
+
 |root  |rootpassword!  |
 
 to connect for the ssh we use this:
