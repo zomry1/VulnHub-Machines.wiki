@@ -150,7 +150,7 @@ We can see a config file, open it
 we can see we have a username and password to MySQL, maybe its the same for the ssh?
 |username|password  |
 |--|--|
-|root  |rootpassword! 
+|root  |rootpassword!  |
 
 to connect for the ssh we use this:
 
